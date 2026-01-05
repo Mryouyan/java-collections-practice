@@ -1,0 +1,8 @@
+# compiled class files and outputs
+/out/
+/target/
+*.class
+
+# macOS and IDE
+.DS_Store
+.vscode/
